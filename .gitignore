@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime data & personal images/configs
+storage/
+captured_images/
+people_database.json
+webcam_config.json
+webcam_config (1).json
